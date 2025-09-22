@@ -1,5 +1,8 @@
-github-cygwin-action
-====================
+gnu-radio-cygwin-prebuilt
+=========================
+### Tutorials
+- [CygwinInstallMain - GNU Radio](https://wiki.gnuradio.org/index.php/CygwinInstallMain)
+
 ### Notes
 - `shell` is ` shell: C:\tools\cygwin\bin\bash.exe --login -o igncr '{0}'`
 - **MUST** hard set cygwin's bash working directory to `${{ github.workspace }}` because it is by default at `~` (see [`.github/workflows/push.yml`](.github/workflows/push.yml)
